@@ -1,0 +1,27 @@
+#include <iostream>
+
+// Function definition for find() (not used in this segment but included for completeness)
+int find(int num) {
+    int first, second;
+    first = num * num;
+    second = first + num;
+    if (second > 100)
+        num = first / 10;
+    else
+        num = first / 20;
+    return num + 2;
+}
+
+// Function definition for discover()
+int discover(int one, int two) {
+    int secret = 0;
+    for (int i = one; i < two; i++)
+        secret = secret + i * i;
+    return secret;
+}
+
+int main() {
+    // Program segment to find the output
+    std::cout << discover(3, 9) << std::endl;
+    return 0;
+}
